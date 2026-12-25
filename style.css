@@ -11,8 +11,8 @@ pre{
    color:greenyellow;
    background-color:black;
    text-align:justify;
-   font-family:cursive;
+   /*font-family:cursive;*/
    text-decoration-line: underline;
-   text-shadow:10px 10px 4px red;
-
+   text-shadow:-10px -10px 4px red;
+   font:italic small-caps bold condensed 16px/1.5 Arial, sans-serif; 
 }
