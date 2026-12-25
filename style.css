@@ -8,11 +8,27 @@ p{
    text-align:justify; 
 }
 pre{
-   color:greenyellow;
-   background-color:black;
-   text-align:justify;
-   /*font-family:cursive;*/
-   text-decoration-line: underline;
-   text-shadow:-10px -10px 4px red;
+    text-shadow:-10px -10px 4px red;
    font:italic small-caps bold condensed 16px/1.5 Arial, sans-serif; 
+}
+table,td,th{
+   border: 2px solid black;
+}
+table{
+   width: 50%;  
+   border-collapse:separate;
+}
+tr{
+   text-align:center;
+   height: 25px;
+}
+td:hover{
+   background-color: green;
+}
+th:hover{
+   background-color: aqua;
+}
+
+tr:nth-child(odd){
+color:brown;
 }
